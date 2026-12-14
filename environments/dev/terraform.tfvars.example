@@ -1,0 +1,3 @@
+location      = "centralindia"
+org_prefix    = "ENT"
+unique_suffix = "dev001"
